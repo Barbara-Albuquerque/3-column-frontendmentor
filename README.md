@@ -2,7 +2,9 @@
 
 Confira o desafio original no [Front-End Mentor](https://www.frontendmentor.io/challenges/3column-preview-card-component-pH92eAR2-), que serviu de base para este projeto.
 
-## Recursos
+# Visualize o projeto!
+[Visualize o projeto online](https://barbara-albuquerque.github.io/3-column-frontendmentor/)
+
 
 - HTML
 - CSS

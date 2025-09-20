@@ -75,6 +75,10 @@ button {
 .attribution {
   font-family: "Lexend Deca", sans-serif;
   align-self: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  justify-self: center;
   padding: 20px;
   margin-top: 50px;
 }

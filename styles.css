@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap");
+
+body {
+  height: 100vh;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.container {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  margin: 50px 320px 0 320px;
+}
+
+.one,
+.two,
+.three {
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  flex: 1;
+  height: 400px;
+}
+.one {
+  background-color: #e38826ff;
+  border-radius: 12px 0 0 12px;
+}
+.two {
+  background-color: #006970ff;
+}
+.three {
+  background-color: #004241ff;
+  border-radius: 0px 12px 12px 0px;
+}
+.icon {
+  height: auto;
+  width: 70px;
+}
+.cards-title {
+  font-family: "Big Shoulders", sans-serif;
+  color: #f2f2f2ff;
+}
+
+.cards-text {
+  font-size: 15px;
+  font-family: "Lexend Deca", sans-serif;
+  flex: 1;
+  color: #ffffffbf;
+  margin-top: 20px;
+}
+button {
+  padding: 10px 30px 10px 30px;
+  border-radius: 50px;
+  background-color: #f2f2f2ff;
+  border-color: transparent;
+  align-self: center;
+  font-size: 15px;
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 600;
+} 
+.one > button a{
+    color: #e38826ff;
+    text-decoration: none;
+} 
+.two > button a{
+    color: #006970ff;
+    text-decoration: none;
+}
+.three > button a{
+    color: #004241ff;
+    text-decoration: none;
+}
+.attribution {
+  font-family: "Lexend Deca", sans-serif;
+  align-self: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.attribution a {
+  text-decoration: none;
+  color:#e38826ff;
+}
